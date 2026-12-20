@@ -1,0 +1,1 @@
+v2.3.0: frosted-glass UI, pick a theme colour on first launch, AI questions can parse dates to create tasks, check for updates moved into About without flicker, subtasks removed, release signing.

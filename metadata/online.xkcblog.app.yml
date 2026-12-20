@@ -1,12 +1,12 @@
 AuthorName: XIAO KE CHEN
 Categories:
 - Productivity
-CurrentVersion: 2.2.0
-CurrentVersionCode: 8
+CurrentVersion: 2.3.0
+CurrentVersionCode: 9
 Description: |-
   Tasks is a free, open-source, offline-first to-do app.
   Your tasks stay on your phone: no account, no server.
-  Categories, priorities, subtasks, repeats, reminders,
+  Categories, priorities, repeats, reminders,
   calendar events, search, statistics, backup and a
   today widget. Seven languages.
 IssueTracker: https://github.com/shihaobaoya1/xkc-tasks/issues
