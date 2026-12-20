@@ -1,9 +1,17 @@
-AuthorName: ''
+AuthorName: XIAO KE CHEN
 Categories:
-- xkc-fdroid
-CurrentVersionCode: 2147483647
-IssueTracker: ''
+- Productivity
+CurrentVersion: 2.2.0
+CurrentVersionCode: 8
+Description: |-
+  Tasks is a free, open-source, offline-first to-do app.
+  Your tasks stay on your phone: no account, no server.
+  Categories, priorities, subtasks, repeats, reminders,
+  calendar events, search, statistics, backup and a
+  today widget. Seven languages.
+IssueTracker: https://github.com/shihaobaoya1/xkc-tasks/issues
+License: MIT
 Name: Tasks
-SourceCode: ''
-Summary: ''
-WebSite: ''
+SourceCode: https://github.com/shihaobaoya1/xkc-tasks
+Summary: Open-source offline to-do app, data stays on your phone
+WebSite: https://xkcblog.online
