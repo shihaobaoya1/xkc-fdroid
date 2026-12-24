@@ -10,7 +10,7 @@ Description: |-
   calendar events, search, statistics, backup and a
   today widget. Seven languages.
 IssueTracker: https://github.com/shihaobaoya1/xkc-tasks/issues
-License: MIT
+License: GPL-3.0-only
 Name: Tasks
 SourceCode: https://github.com/shihaobaoya1/xkc-tasks
 Summary: Open-source offline to-do app, data stays on your phone
