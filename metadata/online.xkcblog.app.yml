@@ -1,8 +1,6 @@
 AuthorName: XIAO KE CHEN
 Categories:
 - Productivity
-CurrentVersion: 3.0.0
-CurrentVersionCode: 12
 Description: |-
   Tasks is a free, open-source, offline-first to-do app.
   Your tasks stay on your phone: no account, no server.
@@ -15,3 +13,5 @@ Name: Tasks
 SourceCode: https://github.com/shihaobaoya1/xkc-tasks
 Summary: Open-source offline to-do app, data stays on your phone
 WebSite: https://xkcblog.online
+CurrentVersion: 3.0.1
+CurrentVersionCode: 13
